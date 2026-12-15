@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="ZaZa.API/ZaZa.API.csproj" Id="00243ffb-8f55-4009-a1fd-305b678ac2c2" />
+    <Project Path="ZaZa.Application/ZaZa.Application.csproj" Id="0cf88575-0fa2-4652-b335-7443d4713416" />
+    <Project Path="ZaZa.Core/ZaZa.Core.csproj" Id="f0d646f2-f88d-48c5-a2c3-799fa782a8b8" />
+    <Project Path="ZaZa.Infrastructure/ZaZa.Infrastructure.csproj" Id="d42c2c04-6d2d-4f15-b32e-e4c3c83c0514" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="../../../../../source/repos/ZaZa/ZaZa.UnitTests/ZaZa.UnitTests.csproj" Id="118e5690-9c5e-4da2-98a7-e74ea266ddbb" />
+  </Folder>
+</Solution>

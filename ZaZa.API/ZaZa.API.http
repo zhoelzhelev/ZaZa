@@ -1,0 +1,6 @@
+@ZaZa.API_HostAddress = http://localhost:5219
+
+GET {{ZaZa.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
